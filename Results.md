@@ -2,12 +2,12 @@
 
 ### Representational Similarity Heatmap
 
-![Representational Similarity Heatmap](https://github.com/schapirolab/hip-sl/blob/master/results/representational_similarity_heatmap.png)
+![Representational Similarity Heatmap](https://github.com/schapirolab/hip-sl/blob/master/results/repsimcorr.png)
 
 ### Representational Similarity Bargraph
 
-![Representational Similarity Bargraph](https://github.com/schapirolab/hip-sl/blob/master/results/representational_similarity_bargraph.png)
+![Representational Similarity Bargraph](https://github.com/schapirolab/hip-sl/blob/master/results/patsimbar.png)
 
 ### Probability of Producing Item Linegraph
 
-![Probability of Producing Linegraph](https://github.com/schapirolab/hip-sl/blob/master/results/probability_of_producing_linegraph.png)
+![Probability of Producing Linegraph](https://github.com/schapirolab/hip-sl/blob/master/results/probofprodline.png)
