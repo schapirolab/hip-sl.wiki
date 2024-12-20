@@ -1,4 +1,4 @@
-300 simulations of the model were run for the following statistical learning results. Please see Schapiro et al. (2017) for more information.
+100 simulations of the model were run for the following statistical learning results. Please see Schapiro et al. (2017) for more information.
 
 ### Representational Similarity Heatmap
 
